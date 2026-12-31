@@ -9,6 +9,22 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ["lucide-react", "react-icons"],
   },
+  async redirects() {
+    return [
+      {
+        // Old GTA 6 URL Google still shows (1,116 impressions Nov 30-Dec 27, 2026)
+        // now 404s; send it permanently to the live release-date page.
+        source: "/gta6/release-date",
+        destination: "/blog/gta-6-release-date-platforms-and-everything-confirmed",
+        permanent: true,
+      },
+      {
+        source: "/gta6",
+        destination: "/gta-6",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
