@@ -12,6 +12,32 @@ const tools = [{name:"React",icon:SiReact},{name:"Flutter",icon:SiFlutter},{name
 export function PortfolioHome() {
   return <PortfolioFrame home>
     <header className="pf-hero"><div><h1>Building intelligent systems.</h1><p>AI Developer · Full Stack Engineer · Co-Founder @ TypingOwl.<br />Building scalable web platforms and AI-driven tools that empower people to learn faster and work smarter.</p></div><Link className="pf-cta" href="/contact">Get in touch <ArrowUpRight size={17} /></Link></header>
+    <section className="pf-intro" aria-labelledby="pf-intro-heading">
+      <span className="pf-eyebrow">What is here</span>
+      <h2 id="pf-intro-heading">Free developer tools, practical courses, and teaching notes — from a developer who teaches.</h2>
+      <p>
+        I am Rabin Ale, a developer, educator, and AI enthusiast based in Nepal. I build modern web
+        applications, AI tools, and interactive systems, and I work as a Computer Trainer teaching
+        programming and software development to students from beginner to advanced level. I am also
+        Co-Founder and Senior Developer of TypingOwl, a platform that helps people improve typing
+        speed and accuracy. This site is where that building and teaching meet: everything here is
+        made to be used, not just looked at.
+      </p>
+      <p>
+        Start with the free browser-based <Link href="/tools">developer tools</Link> for everyday jobs
+        like compressing and converting images, formatting JSON, and inspecting photo metadata — most
+        run entirely in your browser, so your files stay on your device. If you are learning, the{" "}
+        <Link href="/course">courses</Link> teach C++ and web design through real projects instead of
+        theory alone, and the <Link href="/blog">blog</Link> collects tutorials and classroom-tested
+        notes on Java, Next.js, and teaching programming. You can also read more{" "}
+        <Link href="/about">about me and how I work</Link>.
+      </p>
+      <ul className="pf-intro-links">
+        <li><Link href="/tools"><strong>Developer tools</strong><span>Free image, JSON, and code utilities that run in your browser.</span></Link></li>
+        <li><Link href="/course"><strong>Courses</strong><span>Beginner-friendly C++ and web design, built around real projects.</span></Link></li>
+        <li><Link href="/blog"><strong>Blog</strong><span>Tutorials on Java, Next.js, and teaching programming.</span></Link></li>
+      </ul>
+    </section>
     <div className="pf-mobile-stats"><span><b>4+</b>YEARS DEVELOPMENT</span><span><b>10+</b>PROJECTS BUILT</span><span><b>AI + Web</b>& GAME DEV</span></div>
     <section className="pf-marquee" aria-label="Tools I work with"><div className="pf-marquee-label"><span className="pf-eyebrow">DAILY DRIVERS</span><strong>Tools I work with</strong></div><div className="pf-marquee-window"><div className="pf-marquee-track">{[0,1].map(copy => <ul key={copy} aria-hidden={copy === 1}>{tools.map(({name,icon:Icon}) => <li key={name}><Icon aria-hidden="true" /><span>{name}</span></li>)}</ul>)}</div></div></section>
     <div className="pf-explore-label"><h2>Explore</h2><span>Swipe →</span></div>
@@ -23,6 +49,6 @@ export function PortfolioHome() {
       <Link href="/skills" className="pf-card pf-skills"><CardTitle title="Skills" icon={Code2} /><p>What I use to build and teach.</p><ul>{["Programming","Web development","AI / Machine learning","Creative tools","Teaching & mentoring"].map((x,i)=><li key={x}><Code2 size={13}/>{x}<small>0{i+1}</small></li>)}</ul></Link>
       <Link href="/experience" className="pf-card pf-experience"><div><CardTitle title="Experience" icon={BriefcaseBusiness} /><p>The products I build and the people I teach.</p></div><div className="pf-mini-cards"><article><strong>TypingOwl</strong><p>Co-Founder & Senior Developer</p><small>Next.js · TypeScript · Supabase</small></article><article><strong>Computer Trainer</strong><p>Programming & software development</p><small>Teaching · Projects · Mentorship</small></article></div></Link>
     </section>
-    <nav className="pf-home-resources" aria-label="More from Rabin"><Link href="/explore">Explore everything <ArrowUpRight size={13}/></Link><Link href="/tools">Tools</Link><Link href="/games">Games</Link><Link href="/gta-6">GTA 6</Link><Link href="/course">Courses</Link><Link href="/blog">Blog</Link><a href="/rabin-ale-cv.pdf" download>Download CV</a></nav>
+    <nav className="pf-home-resources" aria-label="More from Rabin"><Link href="/explore">Explore everything <ArrowUpRight size={13}/></Link><Link href="/tools">Tools</Link><Link href="/games">Games</Link><Link href="/course">Courses</Link><Link href="/blog">Blog</Link><a href="/rabin-ale-cv.pdf" download>Download CV</a></nav>
   </PortfolioFrame>;
 }
