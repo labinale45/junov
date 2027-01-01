@@ -44,7 +44,7 @@ export function PortfolioRoute({kind}:{kind:Kind}) {
  {kind==="about"&&<><About/><Achievements/><PortfolioAboutDetails/></>}
  {kind==="achievements"&&<Achievements/>}
  {kind==="typingowl"&&<TypingOwlFeatured/>}
- {(kind==="explore"||kind==="tools")&&<><Explore/><LatestBlogPosts/><Link className="pf-cta" href="/gta-6">GTA 6 <ArrowUpRight size={16}/></Link></>}
+ {(kind==="explore"||kind==="tools")&&<><Explore/><LatestBlogPosts/></>}
  {kind==="contact"&&<><HomeFaq/><Contact/><div className="pf-contact-details"><a href="mailto:alejunov@gmail.com">alejunov@gmail.com</a><a href="tel:+9779826175904">+977 9826175904</a><p>Vyas-1, Damauli, Gandaki, Nepal</p></div></>}
  </div>}
  </PortfolioFrame>;

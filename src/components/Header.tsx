@@ -17,7 +17,6 @@ const navLinks = [
   { href: "/#typingowl", label: "TypingOwl", icon: CodeIcon },
   { href: "/#explore", label: "Explore", icon: CompassIcon },
   { href: "/games", label: "Games", icon: GameIcon },
-  { href: "/gta-6", label: "GTA 6", icon: GameIcon },
   { href: "/#about", label: "About", icon: UserIcon },
   { href: "/#contact", label: "Contact", icon: MailIcon },
 ];

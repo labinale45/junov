@@ -19,7 +19,7 @@ export function BlogCard({ post, featured = false }: { post: BlogPost; featured?
           <Icon className="h-3 w-3" aria-hidden />
           {post.category}
         </span>
-        <span className="flex items-center gap-1 text-xs text-slate-500">
+        <span className="flex items-center gap-1 text-xs text-slate-400">
           <Clock className="h-3 w-3" aria-hidden />
           {post.readTimeMinutes} min
         </span>
@@ -29,12 +29,12 @@ export function BlogCard({ post, featured = false }: { post: BlogPost; featured?
         <h2 className={`font-bold text-slate-50 transition-colors group-hover:text-white ${featured ? "text-2xl lg:text-3xl" : "text-lg"}`}>
           {post.title}
         </h2>
-        <p className={`mt-2.5 leading-relaxed text-slate-400 ${featured ? "text-base" : "text-sm line-clamp-3"}`}>
+        <p className={`mt-2.5 leading-relaxed text-slate-300 ${featured ? "text-base" : "text-sm line-clamp-3"}`}>
           {post.description}
         </p>
       </div>
 
-      <div className="flex items-center justify-between text-xs text-slate-500">
+      <div className="flex items-center justify-between text-xs text-slate-400">
         <time dateTime={post.date}>
           {new Date(post.date).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}
         </time>

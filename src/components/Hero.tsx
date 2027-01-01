@@ -51,7 +51,7 @@ export function Hero() {
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="text-slate-400 text-lg max-w-xl mb-10 leading-relaxed"
+              className="text-slate-300 text-lg max-w-xl mb-10 leading-relaxed"
             >
               Building intelligent systems, scalable web platforms, and AI-driven
               tools that empower people to learn faster and work smarter.
@@ -101,7 +101,7 @@ export function Hero() {
                   className="glass rounded-2xl p-4 text-center hover:border-indigo-500/30 transition-colors"
                 >
                   <div className="text-xl font-bold text-white">{stat.value}</div>
-                  <div className="text-xs text-slate-500">{stat.label}</div>
+                  <div className="text-xs text-slate-400">{stat.label}</div>
                 </div>
               ))}
             </motion.div>

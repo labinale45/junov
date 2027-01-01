@@ -16,7 +16,6 @@ export const portfolioLinks = [
   { label: "TypingOwl", href: "/typingowl", icon: Layers },
   { label: "Explore", href: "/explore", icon: BookOpen },
   { label: "Games", href: "/games", icon: Gamepad2 },
-  { label: "GTA 6", href: "/gta-6", icon: Gamepad2 },
   { label: "About", href: "/about", icon: UserRound },
   { label: "FAQs / Contact", href: "/contact", icon: Mail },
 ];

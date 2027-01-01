@@ -782,6 +782,17 @@ Browse the [full tools page](/tools) to see everything available, or jump straig
   },
 ];
 
+/**
+ * Posts shown in blog listings, featured slots, and "latest" sections.
+ * GTA 6 articles stay live at their own URLs (direct links and the
+ * /gta6 redirects keep working via getPostBySlug/getAllPostSlugs below),
+ * but they are not surfaced in listings: this site's focus is developer
+ * tools, courses, and teaching.
+ */
+export const listedBlogPosts: BlogPost[] = blogPosts.filter(
+  (post) => post.category !== "GTA 6" && !post.slug.startsWith("gta-6-"),
+);
+
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
 }
@@ -791,7 +802,7 @@ export function getAllPostSlugs(): string[] {
 }
 
 export function getLatestPosts(limit = 3): BlogPost[] {
-  return [...blogPosts]
+  return [...listedBlogPosts]
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, limit);
 }
